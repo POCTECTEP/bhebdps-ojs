@@ -1,0 +1,25 @@
+{
+  "name": "rpg-homework",
+  "version": "1.0.0",
+  "description": "RPG characters and battle",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "jest --coverage"
+  },
+  "jest": {
+    "collectCoverageFrom": [
+      "src/**/*.js"
+    ],
+    "coverageThreshold": {
+      "global": {
+        "lines": 70,
+        "branches": 60,
+        "functions": 70,
+        "statements": 70
+      }
+    }
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
